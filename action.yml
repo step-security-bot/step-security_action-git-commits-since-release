@@ -1,6 +1,6 @@
 name: Git Commits Since Release
 description: git action that retrieves git commits since the last release
-author: dkhunt27
+author: 'step-security'
 
 branding:
   icon: command

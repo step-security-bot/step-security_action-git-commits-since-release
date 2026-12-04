@@ -5,8 +5,8 @@
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
     "outDir": "./dist",
-    "declaration": true
+    "declaration": false
   },
   "exclude": ["__fixtures__", "__tests__", "coverage", "dist", "node_modules"],
-  "include": ["src", "__tests__/utilites.test.ts"]
+  "include": ["src", "__tests__/utilities.test.ts"]
 }
